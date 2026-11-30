@@ -99,3 +99,36 @@ button, summary { font: inherit; }
 @media (max-width: 640px) {
   :root { --review-offset: 49px; }
 }
+
+.header-call {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  gap: .5rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: .55rem .8rem;
+  border-radius: .38rem;
+  background: #c8081c;
+  font: 640 .91rem/1.15 Golos, Arial, sans-serif;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.header-call:link, .header-call:visited { color: #fff; }
+.header-call:hover { background: #aa0717; }
+.header-call__icon { flex: none; }
+.header-call__label { display: none; }
+.precision .header-call, .poster .header-call { border-radius: 99px; }
+
+@media (max-width: 850px) {
+  .header-call__number { display: none; }
+  .header-call__label { display: inline; }
+}
+@media (max-width: 410px) {
+  .sport-header .header-call, .precision-header .header-call { padding-inline: 0; }
+  .sport-header .header-call__label, .precision-header .header-call__label { display: none; }
+}
+@media (max-width: 365px) {
+  .header-call { gap: .35rem; padding-inline: .62rem; font-size: .875rem; }
+}

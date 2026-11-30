@@ -23,9 +23,8 @@
 .night-brand img { width: 3.1rem; height: 3.1rem; object-fit: contain; border-radius: .6rem; }
 .night-brand b { color: #ff4957; font-weight: inherit; }
 .night-nav { display: flex; gap: clamp(1.2rem, 3vw, 3.5rem); }
-.night-nav a, .night-header__phone, .night-footer__top { text-decoration: none; font-size: .94rem; }
-.night-nav a:hover, .night-header__phone:hover, .night-footer__top:hover { color: #ff6974; }
-.night-header__phone { white-space: nowrap; font-weight: 650; }
+.night-nav a, .night-footer__top { text-decoration: none; font-size: .94rem; }
+.night-nav a:hover, .night-footer__top:hover { color: #ff6974; }
 .night-hero { position: relative; display: grid; min-height: clamp(33rem, 46vw, 45rem); isolation: isolate; overflow: hidden; background: #0a0a0b; }
 .night-hero__photo { position: absolute; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 62% center; }
 .night-hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #050505e8 0%, #050505a8 23%, #05050515 53%, transparent 70%), linear-gradient(0deg, #080809 0%, transparent 23%); }
@@ -99,7 +98,7 @@
   .night-brand { gap: .3rem; }
   .night-brand img { width: 2.65rem; height: 2.65rem; }
   .night-nav { order: 3; width: 100%; gap: 1.45rem; }
-  .night-nav a, .night-header__phone { font-size: .88rem; }
+  .night-nav a { font-size: .88rem; }
   .night-hero { min-height: 0; }
   .night-hero__photo { height: auto; aspect-ratio: 1.36; object-fit: cover; object-position: right center; }
   .night-hero::after { background: linear-gradient(0deg, #09090a 4%, #09090a 30%, #09090a00 73%); }
@@ -121,3 +120,9 @@
   .night-service-list { grid-column: auto; }
 }
 @media (prefers-reduced-motion: reduce) { .night-button { transition: none; } }
+
+@media (max-width: 365px) {
+  .night-header__inner { column-gap: .5rem; }
+  .night-header .night-brand { font-size: 1.05rem; }
+  .night-header .night-brand img { width: 2.25rem; height: 2.25rem; }
+}

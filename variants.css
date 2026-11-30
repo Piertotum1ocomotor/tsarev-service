@@ -34,10 +34,14 @@
   .variant-header { flex-wrap: wrap; min-height: 0; padding-block: .58rem .7rem; gap: .42rem .8rem; }
   .variant-header nav { order: 3; width: 100%; }
   .variant-header nav a { padding-block: .2rem; }
-  .variant-header__action { min-height: 2.55rem; padding-inline: .65rem; }
   .variant-brand img { width: 2.15rem; height: 2.15rem; }
   .variant-brand { font-size: 1.04rem; gap: .32rem; }
   .variant-contacts__intro, .variant-branches { grid-template-columns: 1fr; }
   .variant-contacts__intro { gap: .85rem; margin-bottom: 1.55rem; }
 }
 @media (prefers-reduced-motion: reduce) { .variant-button { transition: none; } }
+
+@media (max-width: 365px) {
+  .variant-header { column-gap: .5rem; }
+  .variant-header .variant-brand { font-size: 1rem; }
+}

@@ -114,18 +114,29 @@
       </ul>
     </section>
 
-    <section class="show-road" aria-labelledby="visit-title">
-      <img src="./assets/samara-volga-hills.webp" alt="Волга и Самарская Лука с Вертолётной площадки" width="1740" height="983" loading="lazy">
-      <div class="variant-wrap show-road__layout show-visit__layout">
-        <div>
-          <h2 id="visit-title">Как записаться на несколько работ</h2>
-          <p>При звонке назовите плановые работы и перечислите симптомы. Например, нужно пройти ТО и проверить стук на неровностях.</p>
-          <a class="variant-button" href="#contacts">Обсудить работы с мастером</a>
+    <section class="show-checkin" aria-labelledby="visit-title">
+      <div class="variant-wrap show-checkin__grid">
+        <div class="show-checkin__copy">
+          <h2 id="visit-title">Что сообщить при записи</h2>
+          <dl class="show-checkin__details">
+            <div>
+              <dt>Автомобиль</dt>
+              <dd>Марка, модель, год выпуска и пробег.</dd>
+            </div>
+            <div>
+              <dt>Работы</dt>
+              <dd>Назовите всё, что нужно сделать. Для ТО уточните, входит ли замена моторного масла.</dd>
+            </div>
+            <div>
+              <dt>Симптомы</dt>
+              <dd>Скажите, когда появилась проблема и в каких условиях она повторяется.</dd>
+            </div>
+          </dl>
+          <a class="variant-button" href="#contacts">Выбрать филиал</a>
         </div>
-        <div class="show-visit__note">
-          <strong>Объём, стоимость и сроки согласуем до ремонта.</strong>
-          <p>Если вы планируете ТО, уточните, входит ли в него замена моторного масла.</p>
-        </div>
+        <figure class="show-checkin__photo">
+          <img src="./assets/garage-check-in.webp" width="1320" height="880" alt="Мастер с диагностическим планшетом рядом с автомобилем в сервисном боксе" loading="lazy" decoding="async">
+        </figure>
       </div>
     </section>
     <section id="workshop" class="show-workshop" aria-labelledby="workshop-title">

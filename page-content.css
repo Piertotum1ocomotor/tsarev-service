@@ -22,8 +22,6 @@
 }
 .night-hero__car { width: min(61%, 67rem); inset-block-end: 12%; }
 .show-hero__content, .night-hero__content { position: relative; z-index: 0; }
-.show-road > img { object-position: 50% 59%; }
-.show-road::after { background: linear-gradient(90deg, #13151703 15%, #0d101626 44%, #101012e8 72%), linear-gradient(0deg, #0b0b0cf2 2%, transparent 43%); }
 
 @media (max-width: 44rem) {
   .night-hero .night-hero__photo { inset: 0 0 auto; height: auto; aspect-ratio: 1.4; object-position: 61% 61%; }
@@ -34,7 +32,6 @@
   .show-hero .show-hero__image { inset: 4.5rem 0 auto; height: auto; aspect-ratio: 1.45; object-position: 87% 53%; }
   .show-hero::before { background: linear-gradient(0deg, #111214 17%, #111214 37%, #10131421 75%), linear-gradient(180deg, #111214 5%, #10111409 43%); }
   .show-hero__car { width: 96%; max-width: 32rem; inset: clamp(6.25rem, 27vw, 11.75rem) 0 auto; margin-inline: auto; }
-  .show-road::after { content: none; }
 }
 
 .photo-credits-link { text-align: center; padding: 0 1rem 1.2rem; font-size: .86rem; }
@@ -93,11 +90,6 @@
 .show-panel__prices div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .35rem .8rem; padding: .5rem 0; border-top: 1px solid #ffffff57; }
 .show-panel__prices dt { color: #ededee; }
 .show-panel__prices dd { margin: 0; font-weight: 690; white-space: nowrap; }
-.show-visit__layout { padding-bottom: clamp(1.35rem, 4vw, 3.25rem); }
-.show-visit__layout > div { padding-bottom: clamp(1.05rem, 4vw, 3.5rem); }
-.show-visit__layout > .show-visit__note { justify-self: stretch; width: 100%; padding: .82rem 0 0; border-top: 1px solid #ffffff78; }
-.show-visit__note strong { font-size: clamp(1.05rem, 1.9vw, 1.35rem); }
-.show-road .show-visit__note p:not(.variant-eyebrow) { margin: .3rem 0 0; max-width: 48rem; }
 
 .poster-services__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(.85rem, 2.25vw, 1.75rem); }
 .poster-service { grid-column: span 5; border-radius: .9rem; padding-bottom: 1.45rem; }
@@ -135,7 +127,6 @@
 }
 @media (max-width: 40rem) {
   .show-panel__prices { max-width: none; }
-  .show-visit__layout > .show-visit__note { padding-bottom: 0; }
   .poster-services__grid, .poster-trip__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .poster-service, .poster-service:nth-child(n) { grid-column: auto; }
   .poster-service img { height: clamp(6.4rem, 25vw, 10rem); }

@@ -1,0 +1,160 @@
+@font-face {
+  font-family: Oswald;
+  src: url('./assets/oswald-cyr.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: Oswald;
+  src: url('./assets/oswald-lat.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-206F, U+20A0-20CF, U+2212;
+}
+.poster {
+  --variant-red: #d91120;
+  --variant-muted: #434d55;
+  --variant-line: #9faab3;
+  --variant-card: #e9eff3;
+  --variant-radius: 99px;
+  --poster-title: Oswald, Golos, Arial, sans-serif;
+  color: #101216;
+  background: #e9f1f4;
+  font: 1rem/1.55 Golos, Arial, sans-serif;
+}
+.poster-frame {
+  width: min(100% - 5.5rem, 91rem);
+  margin: clamp(1rem, 2.6vw, 2.8rem) auto 0;
+  border-radius: clamp(.8rem, 1.6vw, 1.5rem);
+  background: radial-gradient(ellipse at 67% 109%, #eb827e8c, transparent 26%), radial-gradient(ellipse at 48% 50%, #eef1f3, transparent 50%), linear-gradient(166deg, #b0bac4, #c4ced7 55%, #aebac4);
+  overflow: hidden;
+  container-type: inline-size;
+}
+.poster-frame .variant-header { padding-inline: 2.8cqw; min-height: 4.55rem; }
+.poster .variant-header nav a { text-transform: uppercase; font-size: .84rem; }
+.poster .variant-header__action { color: #fff; background: #111317; }
+.poster .variant-header__action:hover { background: #34363a; }
+.poster-stage {
+  position: relative;
+  isolation: isolate;
+  padding: 0 2.8cqw 1.7cqw;
+  min-height: 56cqw;
+  display: grid;
+  align-content: end;
+}
+.poster-stage h1 {
+  position: absolute;
+  z-index: -2;
+  top: -.095em;
+  left: 50%;
+  width: max-content;
+  font: 700 25.8cqw/.99 var(--poster-title);
+  text-transform: uppercase;
+  letter-spacing: -.055em;
+  color: var(--variant-red);
+  transform: translateX(-50%) scaleX(.635);
+}
+.poster-stage::before {
+  content: "";
+  position: absolute;
+  inset: 57% 0 0;
+  z-index: -3;
+  background: linear-gradient(0deg, #e8eef14d, #60697530, transparent);
+}
+.poster-stage__car {
+  position: relative;
+  z-index: -1;
+  width: 81%;
+  margin-inline: auto;
+  transform: translateY(.6cqw);
+  filter: drop-shadow(0 12px 7px #12171d73);
+}
+.poster-stage__car img { width: 100%; }
+.poster-tag {
+  position: absolute;
+  z-index: 1;
+  padding: .42em .6em .52em;
+  background: #101216;
+  color: #f6f6f7;
+  border-radius: 100vw;
+  font: 700 clamp(.85rem, 2.45cqw, 2.2rem)/1 var(--poster-title);
+  text-transform: uppercase;
+}
+.poster-tag--left { top: 12.7cqw; left: 7cqw; }
+.poster-tag--right { top: 7.65cqw; right: 11cqw; }
+.poster-stage__bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(11rem, 1fr) minmax(8.5rem, .66fr);
+  align-items: end;
+  gap: .65rem clamp(1.2rem, 4.4cqw, 4.5rem);
+  position: relative;
+}
+.poster-stage__bottom h2 {
+  font: 700 clamp(2rem, 5.3cqw, 5.6rem)/.94 var(--poster-title);
+  text-transform: uppercase;
+  letter-spacing: -.043em;
+}
+.poster-stage__action { display: grid; align-content: end; gap: .9rem; }
+.poster-stage__action p { max-width: 15rem; color: #15171b; }
+.poster-stage__action .variant-button { padding-inline: clamp(1.1rem, 3.5cqw, 3.4rem); }
+.poster-stage__inset { width: 100%; height: auto; max-width: 14rem; align-self: end; justify-self: end; aspect-ratio: 1.16; object-fit: cover; border-radius: .85rem; }
+.poster-services, .poster-workshop { padding-block: clamp(3.8rem, 8.4vw, 8rem); }
+.poster-heading { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .7fr); align-items: end; gap: 1.5rem; margin-bottom: 1.7rem; }
+.poster-heading h2, .poster-workshop h2, .poster .variant-contacts__intro h2 {
+  margin-top: .65rem;
+  font: 700 clamp(2.5rem, 6.5vw, 6rem)/.97 var(--poster-title);
+  text-transform: uppercase;
+  letter-spacing: -.035em;
+}
+.poster-heading > p, .poster-service > p { color: var(--variant-muted); }
+.poster-services__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .9rem; }
+.poster-service { min-width: 0; background: #f5f7f8; border-radius: .6rem; border: 1px solid #c4cbd1; overflow: hidden; padding-bottom: 1.15rem; }
+.poster-service img { width: 100%; aspect-ratio: 1.54; object-fit: cover; }
+.poster-service h3 { margin: .95rem .88rem .38rem; font-size: clamp(1.15rem, 1.65vw, 1.6rem); letter-spacing: -.035em; line-height: 1.12; }
+.poster-service p { margin-inline: .88rem; }
+.poster-workshop { background: #141719; color: #f5f7f8; }
+.poster-workshop__inner { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 2.2rem clamp(2.2rem, 6vw, 7rem); }
+.poster-workshop figure { position: relative; }
+.poster-workshop img { width: 100%; aspect-ratio: 1.24; object-fit: cover; object-position: center 45%; }
+.poster-workshop figcaption { position: absolute; bottom: 0; left: 0; padding: .45rem .68rem; background: #121416e0; color: #fff; font-size: .88rem; }
+.poster-workshop ol { margin: 1.7rem 0 0; padding: 0; list-style: none; }
+.poster-workshop li { display: grid; gap: .12rem; padding: .7rem 0; border-top: 1px solid #565b61; }
+.poster-workshop li span { color: #d1d7dc; }
+.poster .variant-contacts { background: #dbe3e9; }
+.poster .variant-branch { border-radius: .55rem; }
+
+@media (min-width: 61.01rem) and (max-height: 58rem) {
+  .poster-frame { width: min(100% - 5.5rem, calc((100svh - 9.2rem) / .56)); margin-top: 1.1rem; }
+  .poster-stage__inset { max-width: min(14rem, 16cqw); }
+}
+@media (max-width: 61rem) {
+  .poster-frame { width: calc(100% - 2.15rem); }
+  .poster-stage__bottom { gap: 1.1rem; }
+  .poster-services__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 40rem) {
+  .poster-frame { width: calc(100% - 1.25rem); }
+  .poster-frame .variant-header { min-height: 0; padding-inline: 3.6cqw; }
+  .poster-frame .variant-header nav { justify-content: space-between; gap: .32rem .5rem; }
+  .poster .variant-header nav a { font-size: .75rem; }
+  .poster-stage { padding: 1.05cqw 3.6cqw 4.5cqw; }
+  .poster-stage h1 { top: .015em; font-size: 25.8cqw; }
+  .poster-stage__car { width: 98%; margin: 19cqw auto .8rem; }
+  .poster-tag { font-size: .85rem; }
+  .poster-tag--left { top: 13.5cqw; left: 4.2cqw; }
+  .poster-tag--right { top: 9.5cqw; right: 3.8cqw; }
+  .poster-stage__bottom { grid-template-columns: 1fr auto; column-gap: .5rem; align-items: end; }
+  .poster-stage__bottom h2 { grid-column: 1 / -1; font-size: clamp(2.05rem, 8cqw, 3.5rem); }
+  .poster-stage__action { gap: .62rem; }
+  .poster-stage__action p { font-size: .92rem; }
+  .poster-stage__action .variant-button { min-height: 2.7rem; }
+  .poster-stage__inset { width: clamp(5.4rem, 21cqw, 8.5rem); border-radius: .45rem; }
+  .poster-heading, .poster-workshop__inner { grid-template-columns: 1fr; gap: .95rem; }
+  .poster-workshop__inner > div { order: -1; }
+}
+@media (max-width: 28rem) {
+  .poster-services__grid { grid-template-columns: 1fr; }
+}

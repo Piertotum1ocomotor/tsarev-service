@@ -1,0 +1,54 @@
+.service-extra {
+  --extra-ink: #18191d;
+  --extra-muted: #4d5157;
+  --extra-bg: #f0f1f2;
+  --extra-card: #fff;
+  --extra-line: #c9cbd1;
+  --extra-brand: #d8091d;
+  --extra-radii: .38rem;
+  color: var(--extra-ink);
+  background: var(--extra-bg);
+  font: 1rem/1.55 Golos, Arial, sans-serif;
+}
+.service-extra [hidden] { display: none !important; }
+.service-extra__wrap { width: min(100% - 7.5rem, 82.5rem); margin-inline: auto; }
+.service-extra h2 { margin: 0; font-size: clamp(2.1rem, 4.85vw, 4.55rem); font-weight: 775; line-height: .98; letter-spacing: -.049em; text-wrap: balance; }
+.service-extra__hint { color: var(--extra-muted); max-width: 32rem; margin-top: .7rem !important; }
+.service-extra__button { display: inline-flex; align-items: center; justify-content: center; width: fit-content; min-height: 2.85rem; padding: .65rem 1.15rem; border: 1px solid transparent; border-radius: var(--extra-radii); color: #fff !important; background: #c8091b; font: 660 .94rem/1.28 Golos, Arial, sans-serif; text-align: center; text-decoration: none; }
+.service-extra__button:hover { background: #aa0617; }
+
+
+.service-estimate { padding-block: clamp(3.75rem, 7.6vw, 7.5rem); border-block: 1px solid var(--extra-line); }
+.service-estimate__intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: end; gap: 1.4rem 2rem; }
+.service-estimate__intro { margin-bottom: 1.85rem; }
+.service-estimate__grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(15rem, .85fr); align-items: start; gap: 1rem; }
+.service-estimate__jobs { min-width: 0; margin: 0; border: 0; padding: 0; background: var(--extra-card); border-radius: var(--extra-radii); }
+.service-estimate__job { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: .58rem .8rem; padding: .9rem clamp(.8rem, 2vw, 1.35rem); border-bottom: 1px solid var(--extra-line); cursor: pointer; }
+.service-estimate__job:last-child { border-bottom: 0; }
+.service-estimate__job:hover { background: color-mix(in srgb, var(--extra-brand) 6%, transparent); }
+.service-estimate__job:has(input:checked) { box-shadow: inset 3px 0 var(--extra-brand); background: color-mix(in srgb, var(--extra-brand) 9%, transparent); }
+.service-estimate__job input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: #c8091b; cursor: pointer; }
+.service-estimate__job strong { text-align: end; font-weight: 680; white-space: nowrap; }
+.service-estimate__job small { color: var(--extra-muted); font-size: .86rem; white-space: nowrap; }
+.service-estimate__summary { padding: clamp(1.15rem, 2.4vw, 2rem); border: 1px solid var(--extra-line); border-top: 3px solid var(--extra-brand); border-radius: var(--extra-radii); background: var(--extra-card); }
+.service-estimate__summary-top { display: flex; align-items: start; justify-content: space-between; flex-wrap: wrap; gap: .4rem .8rem; }
+.service-estimate__summary-top h3 { font-size: 1.15rem; line-height: 1.2; letter-spacing: -.02em; }
+.service-estimate__total { display: block; padding-block: .6rem .45rem; font-size: clamp(1.45rem, 2.55vw, 2.55rem); font-weight: 765; line-height: 1.13; letter-spacing: -.038em; }
+.service-estimate__reset { border: 0; background: none; color: inherit; cursor: pointer; padding: 0; font-size: .91rem; text-decoration: underline; text-underline-offset: .25em; }
+.service-estimate__hours { display: grid; gap: .42rem; margin-block: .72rem; }
+.service-estimate__hours select { width: min(100%, 15rem); min-height: 2.5rem; padding: .38rem .6rem; border: 1px solid var(--extra-line); border-radius: .25rem; color: var(--extra-ink); background: var(--extra-card); font: inherit; }
+.service-estimate__summary p { margin: .42rem 0 .85rem; color: var(--extra-muted); }
+.service-estimate__summary .service-extra__button { margin-top: .45rem; }
+
+
+@media (max-width: 64rem) { .service-extra__wrap { width: calc(100% - 4rem); } }
+@media (max-width: 42rem) {
+  .service-extra__wrap { width: calc(100% - 2rem); }
+  .service-estimate__intro, .service-estimate__grid { grid-template-columns: 1fr; gap: .85rem; }
+  .service-estimate__job { gap: .35rem .58rem; }
+  .service-estimate__job strong { font-size: .86rem; }
+}
+@media (max-width: 24rem) {
+  .service-estimate__job { grid-template-columns: auto 1fr; }
+  .service-estimate__job strong { grid-column: 2; text-align: start; }
+}

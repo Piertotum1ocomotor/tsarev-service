@@ -1,0 +1,43 @@
+.variant-wrap { width: min(100% - 6.5rem, 78rem); margin-inline: auto; }
+.variant-header { position: relative; z-index: 2; min-height: 4.6rem; display: flex; justify-content: space-between; align-items: center; gap: .9rem 1.6rem; }
+.variant-brand { display: inline-flex; align-items: center; gap: .55rem; width: max-content; text-decoration: none; font-weight: 760; font-size: 1.17rem; letter-spacing: -.035em; }
+.variant-brand img { flex: 0 0 auto; border-radius: .4rem; }
+.variant-header nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem clamp(1.15rem, 3vw, 3.3rem); }
+.variant-header nav a, .variant-footer a { text-decoration: none; font-size: .92rem; font-weight: 620; }
+.variant-header nav a:hover, .variant-footer a:hover { text-decoration: underline; text-underline-offset: .3em; }
+.variant-button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.95rem; width: fit-content; padding: .59rem 1.2rem; border: 1px solid transparent; border-radius: var(--variant-radius, .25rem); text-decoration: none; background: var(--variant-red, #df0719); color: white; font: 630 .94rem/1.25 Golos, Arial, sans-serif; text-align: center; transition: background-color .18s, color .18s; }
+.variant-button:hover { background: #b90012; }
+.variant-button--outline { background: transparent; color: inherit; border-color: var(--variant-line, #777); }
+.variant-button--outline:hover { color: var(--variant-contrast-text, #fff); background: var(--variant-contrast-fill, #242427); }
+.variant-eyebrow { display: flex; align-items: center; gap: .5rem; color: inherit; font: 620 .86rem/1.25 Golos, Arial, sans-serif; text-transform: uppercase; letter-spacing: .1em; }
+.variant-eyebrow::before { content: ""; flex: 0 0 auto; width: .53rem; aspect-ratio: 1; border-radius: 50%; background: var(--variant-red, #df0719); }
+.variant-contacts { padding-block: clamp(3.5rem, 7vw, 7rem); }
+.variant-contacts__intro { display: grid; align-items: end; grid-template-columns: 1fr minmax(16rem, .64fr); gap: 1.4rem; margin-block: 1rem 2rem; }
+.variant-contacts__intro h2 { font-size: clamp(2.45rem, 4.75vw, 5rem); line-height: 1; letter-spacing: -.052em; }
+.variant-contacts__intro p { color: var(--variant-muted, #56595d); max-width: 27rem; }
+.variant-branches { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.variant-branch { min-width: 0; background: var(--variant-card, #fff); border: 1px solid var(--variant-line, #999); padding: clamp(1.15rem, 2.8vw, 2.15rem); }
+.variant-branch h3 { font-size: clamp(1.45rem, 2.3vw, 2.2rem); line-height: 1.12; letter-spacing: -.04em; }
+.variant-branch dl { display: grid; gap: .42rem; margin-block: 1rem 1.35rem; }
+.variant-branch dl div { display: flex; flex-wrap: wrap; gap: .12rem 1rem; align-items: baseline; }
+.variant-branch dl dt { color: var(--variant-muted, #56595d); min-width: 9.25rem; }
+.variant-branch dd { margin: 0; }
+.variant-branch dd a { white-space: nowrap; font-weight: 640; text-underline-offset: .23em; }
+.variant-branch__actions { display: flex; gap: .56rem; flex-wrap: wrap; }
+.variant-footer { border-top: 1px solid var(--variant-line, #999); }
+.variant-footer__row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; min-height: 6rem; gap: .75rem 2rem; padding-block: 1.2rem; }
+.variant-footer__row span { color: var(--variant-muted, #56595d); font-size: .94rem; }
+.variant-footer__row .variant-brand span { color: inherit; font-size: 1.17rem; }
+@media (max-width: 60rem) { .variant-wrap { width: calc(100% - 3.5rem); } }
+@media (max-width: 40rem) {
+  .variant-wrap { width: calc(100% - 2rem); }
+  .variant-header { flex-wrap: wrap; min-height: 0; padding-block: .58rem .7rem; gap: .42rem .8rem; }
+  .variant-header nav { order: 3; width: 100%; }
+  .variant-header nav a { padding-block: .2rem; }
+  .variant-header__action { min-height: 2.55rem; padding-inline: .65rem; }
+  .variant-brand img { width: 2.15rem; height: 2.15rem; }
+  .variant-brand { font-size: 1.04rem; gap: .32rem; }
+  .variant-contacts__intro, .variant-branches { grid-template-columns: 1fr; }
+  .variant-contacts__intro { gap: .85rem; margin-bottom: 1.55rem; }
+}
+@media (prefers-reduced-motion: reduce) { .variant-button { transition: none; } }

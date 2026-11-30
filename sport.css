@@ -160,7 +160,7 @@
   .sport-header__row {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: "brand menu" "brand call";
+    grid-template-areas: "brand menu" ". call";
     justify-content: stretch;
     gap: 3px 10px;
     padding-block: 8px 11px;

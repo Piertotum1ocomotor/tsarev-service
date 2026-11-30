@@ -4,16 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#f5efe5">
-  <meta name="description" content="Автосервис в Самаре. Осмотр, диагностика и ремонт в «Царёв Сервис».">
-  <title>Царёв Сервис — Автосервис в Самаре</title>
+  <meta name="theme-color" content="#292521">
+  <meta name="description" content="Ремонт двигателя, подвески и тормозов, плановое ТО в Самаре. Согласование работ, гарантия, два филиала.">
+  <title>Автосервис и ремонт · Царёв Сервис, Самара</title>
   <link rel="icon" href="./assets/brand.png">
-  <link rel="preload" as="image" href="./assets/editorial-workshop.webp">
   <link rel="stylesheet" href="./common.css">
   <link rel="stylesheet" href="./heading-fonts.css">
-  <link rel="stylesheet" href="./new-concepts.css">
+  <link rel="stylesheet" href="./new-concepts.css?v=2">
 </head>
-<body class="concept-editorial" id="top">
+<body class="home-workshop" id="top">
   <a class="skip-link" href="#main">К содержимому</a>
   <nav class="review-bar" aria-label="Концепции главной страницы">
     <div class="review-bar__inner">
@@ -29,17 +28,13 @@
       </div>
     </div>
   </nav>
-  <header class="concept-header">
-    <div class="concept-wrap concept-header__layout">
-      <a class="concept-brand" href="#top">
+  <header class="home-header">
+    <div class="home-wrap home-header__row">
+      <a class="home-brand" href="#top" aria-label="Царёв Сервис · к началу страницы">
         <img src="./assets/brand.png" alt="" width="46" height="46">
         <span>Царёв Сервис</span>
       </a>
-      <nav aria-label="Разделы страницы">
-        <a href="#process">Как работаем</a>
-        <a href="#services">Услуги</a>
-        <a href="#contacts">Филиалы</a>
-      </nav>
+      <nav aria-label="Разделы страницы"><a href="#services">Диагностика и ТО</a><a href="#process">Как ремонтируем</a><a href="#contacts">Филиалы</a></nav>
       <a class="header-call" href="tel:+79272616363" aria-label="Позвонить в «Царёв Сервис» по номеру +7 927 261-63-63">
         <img class="header-call__icon" src="./assets/phone.svg" width="19" height="19" alt="">
         <span class="header-call__number">+7 927 261-63-63</span>
@@ -49,78 +44,94 @@
   </header>
   <main id="main">
 
-    <section class="edit-hero concept-wrap" aria-labelledby="edit-title">
-      <div class="edit-hero__copy">
-        <p class="edit-location">Автосервис в Самаре</p>
-        <h1 id="edit-title">Сначала осмотр.<br>Потом ремонт.</h1>
-        <p class="edit-lede">Осмотрим автомобиль, объясним, какие работы нужны, и согласуем цену и срок до ремонта.</p>
-        <div class="edit-actions">
-          <a class="concept-button" href="#contacts">Записаться на осмотр</a>
-          <a class="concept-link" href="#services">Что ремонтируем</a>
+    <section class="work-hero" aria-labelledby="work-title">
+      <picture class="work-hero__image">
+        <source media="(max-width: 650px)" srcset="./assets/service-floor-mobile.webp">
+        <img src="./assets/service-floor-wide.webp" alt="" fetchpriority="high">
+      </picture>
+      <div class="home-wrap work-hero__content">
+        <p class="home-kicker">Царёв Сервис · Самара</p>
+        <h1 id="work-title">Автосервис<br>в Самаре</h1>
+        <p class="home-lede">Диагностика двигателя, плановое ТО, ремонт подвески и тормозов. Стоимость согласуем до начала ремонта.</p>
+        <div class="home-actions"><a class="home-button" href="#contacts">Записаться в сервис <span aria-hidden="true">↗</span></a><a class="arrow-link" href="#services">Услуги и цены <span aria-hidden="true">↓</span></a></div>
+      </div>
+    </section>
+    <div class="work-assurance">
+      <ul class="home-wrap" aria-label="Условия обслуживания">
+        <li><strong>Гарантия</strong><span>на выполненные работы</span></li>
+        <li><strong>Свой склад</strong><span>оригиналы и аналоги запчастей</span></li>
+        <li><strong>Два филиала</strong><span>будни, 09:00–19:00</span></li>
+      </ul>
+    </div>
+
+    <section id="services" class="home-wrap home-section work-services" aria-labelledby="work-services-title">
+      <div class="home-section__head"><h2 id="work-services-title">Что можно сделать<br>в «Царёв Сервис»</h2><p>Ориентиры за работу. Стоимость деталей и расходников мастер уточнит при согласовании.</p></div>
+      <div class="work-services__layout">
+        <article class="work-services__feature">
+          <img src="./assets/garage-diagnostic.webp" alt="Диагностический планшет рядом с открытым капотом" loading="lazy" decoding="async">
+          <div><h3>Диагностика двигателя</h3><p>Считывание ошибок, замер компрессии и эндоскопия по показаниям.</p><strong>350–2 700 ₽</strong></div>
+        </article>
+        <div class="work-services__list">
+          <article><div><h3>Плановое ТО</h3><p>Моторное масло, фильтры, технические жидкости.</p></div><strong>900–2 100 ₽</strong></article>
+          <article><div><h3>Подвеска и тормоза</h3><p>Осмотр ходовой, ремонт подвески и замена тормозных колодок.</p></div><strong>Замена колодок · от 700 ₽</strong></article>
+          <article><div><h3>Климат и охлаждение</h3><p>Обслуживание кондиционера и отопления, промывка радиаторов.</p></div><strong>Обслуживание кондиционера · от 1 500 ₽</strong></article>
+          <a class="arrow-link" href="#contacts">Уточнить стоимость по телефону <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <figure class="edit-hero__photo">
-        <img src="./assets/editorial-workshop.webp" alt="Автомеханик осматривает автомобиль с открытым капотом" fetchpriority="high">
-      </figure>
     </section>
 
-    <section class="edit-story" id="process" aria-labelledby="edit-process">
-      <div class="concept-wrap edit-story__grid">
-        <header>
-          <h2 id="edit-process">Как проходит ремонт</h2>
-        </header>
-        <dl>
-          <div><dt>Что нужно сделать</dt><dd>Мастер объяснит, что показала проверка, и предложит перечень работ.</dd></div>
-          <div><dt>Цена и срок</dt><dd>Согласуем работы, запчасти, стоимость и срок до начала ремонта.</dd></div>
-          <div><dt>Выдача автомобиля</dt><dd>Расскажем, что сделали и какая гарантия действует на эти работы.</dd></div>
-        </dl>
+    <section id="process" class="work-process home-section" aria-labelledby="work-process-title">
+      <div class="home-wrap work-process__layout">
+        <div><h2 id="work-process-title">Что происходит после записи</h2><p>Приезжайте в согласованное время. Если диагностика уже была, возьмите результаты с собой.</p></div>
+        <ol>
+          <li><div><h3>Осматриваем автомобиль</h3><p>Уточняем, когда проявляется проблема, и выбираем подходящую проверку.</p></div></li>
+          <li><div><h3>Согласуем ремонт</h3><p>Обсуждаем список работ, запчасти, цену и срок до начала ремонта.</p></div></li>
+          <li><div><h3>Выдаём автомобиль</h3><p>Объясняем, что сделали и какие условия гарантии действуют по заказу.</p></div></li>
+        </ol>
       </div>
     </section>
 
-    <section class="edit-services concept-wrap" id="services" aria-labelledby="edit-services">
-      <h2 id="edit-services">Обслуживание и ремонт</h2>
-      <div class="edit-services__list">
-        <article><h3>Двигатель</h3><p>Считываем ошибки. По показаниям проверяем цилиндры эндоскопом или замеряем компрессию.</p></article>
-        <article><h3>Плановое ТО</h3><p>Меняем моторное масло, фильтры и технические жидкости. Отдельно меняем масло в АКПП.</p></article>
-        <article><h3>Ходовая и климат</h3><p>Проверяем подвеску и тормоза, обслуживаем кондиционер и систему охлаждения.</p></article>
+    <section class="home-wrap home-section work-parts" aria-labelledby="work-parts-title">
+      <img src="./assets/garage-parts.webp" alt="Автомобильные запчасти на стеллажах" loading="lazy" decoding="async">
+      <div><h2 id="work-parts-title">Запчасти со своего склада</h2><p>Подбираем оригинальные детали и аналоги. Для подбора назовите марку, модель и год выпуска. Наличие по вашему автомобилю подскажет специалист по запчастям.</p><a class="arrow-link" href="#contacts">Телефоны по запчастям <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="work-faq home-wrap" aria-labelledby="work-faq-title">
+      <h2 id="work-faq-title">Перед визитом</h2>
+      <div>
+        <details><summary>Можно приехать со своими запчастями?</summary><p>Обсудите это с мастером при записи. Он уточнит, подходят ли детали для ремонта.</p></details>
+        <details><summary>Что сообщить при записи на ТО?</summary><p>Назовите марку, модель, год выпуска и пробег. Если масло или фильтры недавно меняли, скажите об этом мастеру.</p></details>
+        <details><summary>Где узнать условия гарантии?</summary><p>Мастер объяснит условия для вашего заказа при согласовании работ.</p></details>
       </div>
     </section>
 
-    <section id="contacts" class="concept-contacts" aria-labelledby="contact-title">
-      <div class="concept-wrap">
-        <div class="concept-contact__head">
-          <h2 id="contact-title">Куда приехать</h2>
-          <p>Позвоните мастеру выбранного филиала. По будням с 09:00 до 19:00.</p>
-        </div>
-        <div class="concept-contacts__cards">
-        <article class="concept-branch" id="stara-zagora">
+    <section class="work-booking home-section" id="contacts" aria-labelledby="work-booking-title">
+      <div class="home-wrap">
+        <div class="home-section__head"><h2 id="work-booking-title">Запишитесь<br>в удобный филиал</h2><p>Самара · Пн–Пт, 09:00–19:00</p></div>
+        <div class="branch-list"><article class="branch" id="stara-zagora">
           <h3>ул. Стара-Загора, 168Б</h3>
           <dl>
-            <div><dt>Ремонт · Михаил</dt><dd><a href="tel:+79272616363">+7 927 261-63-63</a></dd></div>
+            <div><dt>Ремонт · Михаил</dt><dd><a class="branch__number" href="tel:+79272616363">+7 927 261-63-63</a></dd></div>
             <div><dt>Запчасти · Евгений</dt><dd><a href="tel:+79023785533">+7 902 378-55-33</a></dd></div>
           </dl>
-          <a class="concept-map" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB.%20%D0%A1%D1%82%D0%B0%D1%80%D0%B0-%D0%97%D0%B0%D0%B3%D0%BE%D1%80%D0%B0%2C%20168%D0%91">Открыть на карте</a>
+          <a class="arrow-link" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB.%20%D0%A1%D1%82%D0%B0%D1%80%D0%B0-%D0%97%D0%B0%D0%B3%D0%BE%D1%80%D0%B0%2C%20168%D0%91" aria-label="На карте · ул. Стара-Загора, 168Б">На карте <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="concept-branch" id="tashkentsky">
+        <article class="branch" id="tashkentsky">
           <h3>Ташкентский переулок, 68</h3>
           <dl>
-            <div><dt>Ремонт · Дмитрий</dt><dd><a href="tel:+79270114411">+7 927 011-44-11</a></dd></div>
+            <div><dt>Ремонт · Дмитрий</dt><dd><a class="branch__number" href="tel:+79270114411">+7 927 011-44-11</a></dd></div>
             <div><dt>Запчасти · Роман</dt><dd><a href="tel:+79270116611">+7 927 011-66-11</a></dd></div>
           </dl>
-          <a class="concept-map" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%2068">Открыть на карте</a>
-        </article>
-        </div>
+          <a class="arrow-link" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%2068" aria-label="На карте · Ташкентский переулок, 68">На карте <span aria-hidden="true">↗</span></a>
+        </article></div>
       </div>
     </section>
   </main>
-  <footer class="concept-footer">
-    <div class="concept-wrap concept-footer__layout">
-      <a class="concept-brand" href="#top">
-        <img src="./assets/brand.png" alt="" width="46" height="46">
-        <span>Царёв Сервис</span>
-      </a>
+  <footer class="home-footer">
+    <div class="home-wrap home-footer__row">
+      <a class="home-brand" href="#top"><img src="./assets/brand.png" alt="" width="46" height="46"><span>Царёв Сервис</span></a>
+      <p>Самара · Пн–Пт, 09:00–19:00</p>
       <a href="./photos.html">Источники фотографий</a>
-      <a href="#top">К началу страницы</a>
     </div>
   </footer>
 </body>

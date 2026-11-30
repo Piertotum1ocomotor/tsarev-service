@@ -4,16 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#eaf0f7">
-  <meta name="description" content="Диагностика автомобиля в Самаре. Выберите симптом и запишитесь в «Царёв Сервис».">
-  <title>Царёв Сервис — Диагностика автомобиля в Самаре</title>
+  <meta name="theme-color" content="#eeefe6">
+  <meta name="description" content="Автосервис в Самаре. Выберите симптом, узнайте, с какой проверки начать, посмотрите ориентиры по стоимости и запишитесь в один из двух филиалов.">
+  <title>Диагностика, ТО и ремонт автомобиля · Царёв Сервис, Самара</title>
   <link rel="icon" href="./assets/brand.png">
-  <link rel="preload" as="image" href="./assets/signal-diagnostics.webp">
   <link rel="stylesheet" href="./common.css">
   <link rel="stylesheet" href="./heading-fonts.css">
-  <link rel="stylesheet" href="./new-concepts.css">
+  <link rel="stylesheet" href="./new-concepts.css?v=2">
 </head>
-<body class="concept-signal" id="top">
+<body class="home-diagnostics" id="top">
   <a class="skip-link" href="#main">К содержимому</a>
   <nav class="review-bar" aria-label="Концепции главной страницы">
     <div class="review-bar__inner">
@@ -29,17 +28,13 @@
       </div>
     </div>
   </nav>
-  <header class="concept-header">
-    <div class="concept-wrap concept-header__layout">
-      <a class="concept-brand" href="#top">
+  <header class="home-header">
+    <div class="home-wrap home-header__row">
+      <a class="home-brand" href="#top" aria-label="Царёв Сервис · к началу страницы">
         <img src="./assets/brand.png" alt="" width="46" height="46">
         <span>Царёв Сервис</span>
       </a>
-      <nav aria-label="Разделы страницы">
-        <a href="#symptoms">Симптомы</a>
-        <a href="#maintenance">ТО</a>
-        <a href="#contacts">Филиалы</a>
-      </nav>
+      <nav aria-label="Разделы страницы"><a href="#symptoms">Диагностика</a><a href="#prices">Цены за работу</a><a href="#contacts">Филиалы</a></nav>
       <a class="header-call" href="tel:+79272616363" aria-label="Позвонить в «Царёв Сервис» по номеру +7 927 261-63-63">
         <img class="header-call__icon" src="./assets/phone.svg" width="19" height="19" alt="">
         <span class="header-call__number">+7 927 261-63-63</span>
@@ -49,91 +44,105 @@
   </header>
   <main id="main">
 
-    <section class="signal-hero concept-wrap" aria-labelledby="signal-title">
-      <div class="signal-hero__grid">
-        <div class="signal-hero__text">
-          <p>Диагностика в Самаре</p>
-          <h1 id="signal-title">Что беспокоит автомобиль?</h1>
-          <p>Выберите симптом и узнайте, с какой проверки можно начать в «Царёв Сервис».</p>
+    <section class="signal-hero" aria-labelledby="signal-title">
+      <div class="home-wrap signal-hero__layout">
+        <div class="signal-intro">
+          <p class="home-kicker">Царёв Сервис · Самара</p>
+          <h1 id="signal-title">Диагностика,<br>ТО и ремонт<br>автомобиля</h1>
+          <p class="home-lede">Проверим двигатель, подвеску, тормоза или кондиционер. Согласуем стоимость до ремонта и дадим гарантию на выполненные работы.</p>
+          <div class="home-actions"><a class="home-button" href="#contacts">Записаться <span aria-hidden="true">↗</span></a><a class="arrow-link" href="#prices">Цены на работы <span aria-hidden="true">↓</span></a></div>
+          <p class="signal-hours">Два филиала в Самаре · Пн–Пт, 09:00–19:00</p>
         </div>
-        <figure class="signal-hero__image">
-          <img src="./assets/signal-diagnostics.webp" alt="Диагностический прибор у открытого капота автомобиля" fetchpriority="high">
-        </figure>
-      </div>
-      <div class="signal-routing" id="symptoms">
-        <fieldset>
-          <legend>Выберите симптом</legend>
-          <div class="signal-choices">
-            <label><input type="radio" name="symptom" id="symptom-engine" checked><span>Горит Check Engine</span></label>
-            <label><input type="radio" name="symptom" id="symptom-suspension"><span>Стук или вибрация</span></label>
-            <label><input type="radio" name="symptom" id="symptom-climate"><span>Плохо охлаждает</span></label>
+        <div class="signal-selector" id="symptoms">
+          <h2 id="signal-selector-title">С чего начать?</h2>
+          <fieldset>
+            <legend class="screen-reader">Выберите симптом или плановое ТО</legend>
+            <div class="signal-choices">
+              <label><input type="radio" name="symptom" id="symptom-engine" checked><span>Горит Check Engine</span></label>
+              <label><input type="radio" name="symptom" id="symptom-suspension"><span>Стук или вибрация</span></label>
+              <label><input type="radio" name="symptom" id="symptom-climate"><span>Не охлаждает кондиционер</span></label>
+              <label><input type="radio" name="symptom" id="symptom-maintenance"><span>Подошло время ТО</span></label>
+            </div>
+          </fieldset>
+          <div class="signal-results">
+            <article class="signal-result" data-symptom-panel="engine">
+              <h3>Диагностика двигателя</h3><p>Сообщите мастеру, изменились ли тяга, обороты или запуск. Начнём с проверки кодов ошибок.</p>
+              <div class="signal-result__price"><strong>350–2 700 ₽</strong><span>Диагностика двигателя · ориентир за работу</span></div>
+            </article>
+            <article class="signal-result" data-symptom-panel="suspension">
+              <h3>Проверка подвески и тормозов</h3><p>Скажите, когда появляется шум: на неровностях, в повороте или при торможении. Это поможет выбрать проверку.</p>
+              <div class="signal-result__price"><strong>900–1 800 ₽/ч</strong><span>Ремонт подвески · ориентир за работу</span></div>
+            </article>
+            <article class="signal-result" data-symptom-panel="climate">
+              <h3>Проверка кондиционера</h3><p>Уточните, стал ли воздух теплее или ослаб сам поток. Мастер подскажет, с чего начать.</p>
+              <div class="signal-result__price"><strong>1 500–2 000 ₽</strong><span>Обслуживание кондиционера и отопления · ориентир за работу</span></div>
+            </article>
+            <article class="signal-result" data-symptom-panel="maintenance">
+              <h3>Плановое обслуживание</h3><p>Назовите марку, модель, год выпуска и пробег. Мастер уточнит, какие работы пора сделать.</p>
+              <div class="signal-result__price"><strong>900–2 100 ₽</strong><span>Техническое обслуживание · ориентир за работу</span></div>
+            </article>
           </div>
-        </fieldset>
-        <div class="signal-results">
-          <article class="signal-result" data-symptom-panel="engine">
-            <div><h2>Диагностика двигателя</h2><p>Считываем коды ошибок. При записи сообщите, изменились ли тяга, обороты или запуск.</p></div>
-            <div class="signal-result__price"><strong>350–2 700 ₽</strong><span>Диагностика двигателя</span><a class="concept-button" href="#contacts">Записаться</a></div>
-          </article>
-          <article class="signal-result" data-symptom-panel="suspension">
-            <div><h2>Проверка подвески и тормозов</h2><p>Мастер спросит, когда появляется звук или вибрация: на неровностях, в повороте или при торможении.</p></div>
-            <div class="signal-result__price"><strong>900–1 800 ₽/ч</strong><span>Ремонт подвески</span><a class="concept-button" href="#contacts">Записаться</a></div>
-          </article>
-          <article class="signal-result" data-symptom-panel="climate">
-            <div><h2>Проверка кондиционера</h2><p>Скажите мастеру, стал ли воздух теплее или ослаб сам поток. Это поможет выбрать проверку.</p></div>
-            <div class="signal-result__price"><strong>1 500–2 000 ₽</strong><span>Обслуживание кондиционера и отопления</span><a class="concept-button" href="#contacts">Записаться</a></div>
-          </article>
+          <a class="arrow-link signal-selector__booking" href="#contacts">Обсудить с мастером <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="signal-price-note">Цены на работы ориентировочные. Итог согласуем после осмотра.</p>
       </div>
     </section>
 
-    <section class="signal-maintenance concept-wrap" id="maintenance" aria-labelledby="maintenance-title">
-      <div>
-        <h2 id="maintenance-title">Если нужно плановое ТО</h2>
-        <p>Назовите марку, модель, год выпуска и пробег. Мастер подскажет, какие работы обсудить при записи.</p>
+    <section class="signal-diagnostics" aria-labelledby="signal-check-title">
+      <div class="signal-diagnostics__photo"><img src="./assets/signal-diagnostics.webp" alt="Диагностический прибор подключён к автомобилю" loading="lazy" decoding="async"></div>
+      <div class="signal-diagnostics__copy">
+        <h2 id="signal-check-title">Что проверяем у двигателя</h2>
+        <dl>
+          <div><dt>Ошибки и параметры работы</dt><dd>Подключаем сканер, считываем коды ошибок и проверяем данные блока управления.</dd></div>
+          <div><dt>Компрессия</dt><dd>При необходимости измеряем давление в цилиндрах.</dd></div>
+          <div><dt>Состояние цилиндров</dt><dd>По показаниям осматриваем их эндоскопом.</dd></div>
+        </dl>
       </div>
-      <ul>
-        <li>Моторное масло и фильтры</li>
-        <li>Масло в АКПП</li>
-        <li>Технические жидкости</li>
-      </ul>
     </section>
 
-    <section id="contacts" class="concept-contacts" aria-labelledby="contact-title">
-      <div class="concept-wrap">
-        <div class="concept-contact__head">
-          <h2 id="contact-title">Позвоните в удобный филиал</h2>
-          <p>В каждом филиале отдельные номера по ремонту и запчастям. Пн–Пт, 09:00–19:00.</p>
-        </div>
-        <div class="concept-contacts__cards">
-        <article class="concept-branch" id="stara-zagora">
+    <section id="prices" class="home-wrap home-section signal-prices" aria-labelledby="signal-price-title">
+      <div class="home-section__head"><h2 id="signal-price-title">Цены за работу</h2><p>Диапазоны ориентировочные. Запчасти и расходники считаются отдельно. Итог согласуем после осмотра.</p></div>
+      <dl>
+        <div><dt>Диагностика двигателя</dt><dd>350–2 700 ₽</dd></div>
+        <div><dt>Замена моторного масла</dt><dd>700–1 100 ₽</dd></div>
+        <div><dt>Замена масла в АКПП</dt><dd>800–2 500 ₽</dd></div>
+        <div><dt>Замена тормозных колодок</dt><dd>700–3 000 ₽</dd></div>
+        <div><dt>Обслуживание кондиционера и отопления</dt><dd>1 500–2 000 ₽</dd></div>
+        <div><dt>Промывка радиаторов</dt><dd>3 800–8 500 ₽</dd></div>
+      </dl>
+    </section>
+
+    <section class="signal-visit" aria-labelledby="signal-visit-title">
+      <div class="home-wrap signal-visit__grid">
+        <h2 id="signal-visit-title">Что взять на диагностику</h2>
+        <ul><li>Результаты прошлой проверки и коды ошибок, если они сохранились.</li><li>Недавний заказ-наряд, если проблема появилась после ремонта.</li><li>Описание симптома: когда возник и в каких условиях повторяется.</li></ul>
+      </div>
+    </section>
+
+    <section id="contacts" class="home-wrap home-section signal-booking" aria-labelledby="signal-contact-title">
+      <div class="home-section__head"><h2 id="signal-contact-title">Выберите филиал</h2><p>Мастер уточнит, с какой проверки начать, и предложит время. Пн–Пт, 09:00–19:00.</p></div>
+      <div class="branch-list"><article class="branch" id="stara-zagora">
           <h3>ул. Стара-Загора, 168Б</h3>
           <dl>
-            <div><dt>Ремонт · Михаил</dt><dd><a href="tel:+79272616363">+7 927 261-63-63</a></dd></div>
+            <div><dt>Ремонт · Михаил</dt><dd><a class="branch__number" href="tel:+79272616363">+7 927 261-63-63</a></dd></div>
             <div><dt>Запчасти · Евгений</dt><dd><a href="tel:+79023785533">+7 902 378-55-33</a></dd></div>
           </dl>
-          <a class="concept-map" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB.%20%D0%A1%D1%82%D0%B0%D1%80%D0%B0-%D0%97%D0%B0%D0%B3%D0%BE%D1%80%D0%B0%2C%20168%D0%91">Открыть на карте</a>
+          <a class="arrow-link" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D1%83%D0%BB.%20%D0%A1%D1%82%D0%B0%D1%80%D0%B0-%D0%97%D0%B0%D0%B3%D0%BE%D1%80%D0%B0%2C%20168%D0%91" aria-label="На карте · ул. Стара-Загора, 168Б">На карте <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="concept-branch" id="tashkentsky">
+        <article class="branch" id="tashkentsky">
           <h3>Ташкентский переулок, 68</h3>
           <dl>
-            <div><dt>Ремонт · Дмитрий</dt><dd><a href="tel:+79270114411">+7 927 011-44-11</a></dd></div>
+            <div><dt>Ремонт · Дмитрий</dt><dd><a class="branch__number" href="tel:+79270114411">+7 927 011-44-11</a></dd></div>
             <div><dt>Запчасти · Роман</dt><dd><a href="tel:+79270116611">+7 927 011-66-11</a></dd></div>
           </dl>
-          <a class="concept-map" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%2068">Открыть на карте</a>
-        </article>
-        </div>
-      </div>
+          <a class="arrow-link" href="https://yandex.ru/maps/?text=%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%B0%2C%20%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%B5%D1%80%D0%B5%D1%83%D0%BB%D0%BE%D0%BA%2C%2068" aria-label="На карте · Ташкентский переулок, 68">На карте <span aria-hidden="true">↗</span></a>
+        </article></div>
     </section>
   </main>
-  <footer class="concept-footer">
-    <div class="concept-wrap concept-footer__layout">
-      <a class="concept-brand" href="#top">
-        <img src="./assets/brand.png" alt="" width="46" height="46">
-        <span>Царёв Сервис</span>
-      </a>
+  <footer class="home-footer">
+    <div class="home-wrap home-footer__row">
+      <a class="home-brand" href="#top"><img src="./assets/brand.png" alt="" width="46" height="46"><span>Царёв Сервис</span></a>
+      <p>Самара · Пн–Пт, 09:00–19:00</p>
       <a href="./photos.html">Источники фотографий</a>
-      <a href="#top">К началу страницы</a>
     </div>
   </footer>
 </body>

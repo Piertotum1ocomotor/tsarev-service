@@ -125,10 +125,6 @@ button, summary { font: inherit; }
   .header-call__number { display: none; }
   .header-call__label { display: inline; }
 }
-@media (max-width: 410px) {
-  .sport-header .header-call, .precision-header .header-call { padding-inline: 0; }
-  .sport-header .header-call__label, .precision-header .header-call__label { display: none; }
-}
 @media (max-width: 365px) {
   .header-call { gap: .35rem; padding-inline: .62rem; font-size: .875rem; }
 }

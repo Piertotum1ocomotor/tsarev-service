@@ -182,11 +182,20 @@
 }
 @media (max-width: 675px) {
   .precision-shell { width: calc(100% - 38px); }
-  .precision-header__row { min-height: 66px; gap: clamp(5px, 2vw, 13px); }
-  .precision-brand img { width: 43px; height: 43px; }
+  .precision-header__row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "brand menu" "brand call";
+    justify-content: stretch;
+    gap: 3px 10px;
+    padding-block: 8px 11px;
+  }
+  .precision-header .precision-brand { grid-area: brand; gap: 9px; line-height: 1.1; white-space: normal; }
+  .precision-header .header-call { grid-area: call; }
+  .precision-header .precision-brand img { flex: none; width: 52px; height: 52px; }
   .precision-nav { display: none; }
-  .precision-menu { display: block; }
-  .precision-menu summary { display: flex; align-items: center; gap: 9px; min-height: 44px; padding-inline: 7px; list-style: none; cursor: pointer; font-size: 0.9375rem; font-weight: 740; }
+  .precision-menu { grid-area: menu; display: block; }
+  .precision-menu summary { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding-inline: 7px; list-style: none; cursor: pointer; font-size: 0.9375rem; font-weight: 740; }
   .precision-menu summary::-webkit-details-marker { display: none; }
   .precision-menu summary::after { content: ''; width: 7px; height: 7px; border-right: 1px solid; border-bottom: 1px solid; transform: translateY(-2px) rotate(45deg); }
   .precision-menu[open] summary::after { transform: translateY(2px) rotate(225deg); }
@@ -226,6 +235,6 @@
 
 @media (max-width: 365px) {
   .precision-header .precision-brand { gap: 7px; font-size: 1rem; }
-  .precision-header .precision-brand img { width: 38px; height: 38px; }
+  .precision-header .precision-brand img { width: 46px; height: 46px; }
   .precision-menu summary { gap: 6px; padding-inline: 4px; }
 }

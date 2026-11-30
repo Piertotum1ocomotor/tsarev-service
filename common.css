@@ -128,3 +128,9 @@ button, summary { font: inherit; }
 @media (max-width: 365px) {
   .header-call { gap: .35rem; padding-inline: .62rem; font-size: .875rem; }
 }
+
+@media (max-width: 455px) {
+  .review-bar__inner { width: calc(100% - 12px); }
+  .review-bar__links { display: grid; width: min(100%, 23rem); grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 2px; }
+  .review-bar__links a { min-width: 0; }
+}
